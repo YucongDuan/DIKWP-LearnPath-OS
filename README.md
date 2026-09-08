@@ -1,8 +1,10 @@
 # DIKWP LearnPath OS
 
-**DIKWP LearnPath OS** is an open-source, offline-first personalized education system for learner-centered planning, formative evidence ledgers, concept mastery maps, misconception discovery, teacher handoff notes, family learning briefs, and equitable learning pathways.
+Created by Yucong Duan (段玉聪).
 
-It is **not** an automated grading, admissions, ranking, surveillance, proctoring, or high-stakes decision system. It is designed as a **pre-decision semantic support layer** for learners, teachers, tutors, families, schools, NGOs, and community education programs.
+DIKWP LearnPath OS is an open-source, offline-first personalized education system for learner-centered planning, formative evidence ledgers, concept mastery maps, misconception discovery, teacher handoff notes, family learning briefs, and equitable learning pathways.
+
+It is not an automated grading, admissions, ranking, surveillance, proctoring, or high-stakes decision system. It is designed as a pre-decision semantic support layer for learners, teachers, tutors, families, schools, NGOs, and community education programs.
 
 ## Core idea
 
